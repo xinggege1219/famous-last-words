@@ -1,3 +1,5 @@
+"""Write the one line an agent says right before breaking production."""
+
 import os
 
 LINE = "The tests were flaky, so I taught CI to retry until it agreed with me. Deploying now."
